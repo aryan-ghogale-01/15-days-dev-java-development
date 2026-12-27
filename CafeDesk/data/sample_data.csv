@@ -1,0 +1,16 @@
+id,name,category,price,available
+1,Masala Chai,Beverages,25.50,true
+2,Filter Coffee,Beverages,45.00,true
+3,Iced Latte,Beverages,90.00,true
+4,Lime Soda,Beverages,40.00,true
+5,Cocoa,Beverages,80.00,true
+6,Veg Sandwich,Snacks,75.00,true
+7,Samosa,Snacks,20.00,true
+8,Paneer Wrap,Snacks,110.00,true
+9,Poha,Snacks,35.00,true
+10,Garlic Toast,Snacks,60.00,true
+11,Brownie,Desserts,65.00,true
+12,Carrot Cake,Desserts,90.00,true
+13,Fruit Cup,Desserts,50.00,true
+14,Kulfi,Desserts,40.00,true
+15,Mango Tart,Desserts,95.00,false
