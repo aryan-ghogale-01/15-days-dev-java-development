@@ -1,0 +1,11 @@
+id,name,department,designation,salary,contact,joined
+1001,Mira Sen,Design,Designer,42000,0000000001,2023-01-10
+1002,Ravi Nath,Sales,Analyst,43500,0000000002,2023-02-10
+1003,Sam Roy,IT,Developer,45000,0000000003,2023-03-10
+1004,Tara Jain,HR,Recruiter,46500,0000000004,2023-04-10
+1005,Neel Patil,Finance,Accountant,48000,0000000005,2023-05-10
+1006,Kavya Desai,Support,Agent,49500,0000000006,2023-06-10
+1007,Anil Das,Sales,Associate,51000,0000000007,2023-07-10
+1008,Sara Rao,IT,Tester,52500,0000000008,2023-08-10
+1009,Dev Mehta,Design,Illustrator,54000,0000000009,2023-09-10
+1010,Ria Ali,Support,Coordinator,55500,0000000010,2023-10-10
