@@ -1,0 +1,31 @@
+id,subject,prompt,A,B,C,D,answer
+Q01,Java,Which keyword introduces a Java class declaration?,new,class,import,void,B
+Q02,Networks,Which service looks up an IP address for a host name?,DNS,FTP,SMTP,NTP,A
+Q03,OS,Which component chooses the next ready process to run?,Linker,Loader,Compiler,CPU scheduler,D
+Q04,DBMS,Which SQL clause filters rows before grouping?,ORDER BY,HAVING,WHERE,FROM,C
+Q05,Structures,Which structure returns the most recently pushed entry first?,Stack,FIFO queue,Set,Graph,A
+Q06,Java,What does 9 / 2 evaluate to with Java int operands?,4.5,5,4,0,C
+Q07,Networks,Which transport provides a reliable ordered byte stream?,UDP,TCP,IP,ARP,B
+Q08,OS,What is a running instance of a program called?,File,Page,Directory,Process,D
+Q09,DBMS,Which constraint identifies each row uniquely and disallows nulls?,DEFAULT,PRIMARY KEY,CHECK alone,FOREIGN KEY alone,B
+Q10,Structures,Which algorithm repeatedly halves a sorted array search interval?,Binary search,Linear scan,Bubble sort,DFS,A
+Q11,Java,Which expression reads the length of an array named ids?,ids.size(),ids.length,ids.length(),length(ids),B
+Q12,Networks,How many bits are in an IPv4 address?,16,64,128,32,D
+Q13,OS,Which memory unit is mapped to a physical frame in paging?,Thread,Page,File,Register,B
+Q14,DBMS,Which SQL function counts every row in a group?,SUM(id),COUNT(*),MAX(id),AVG(id),B
+Q15,Structures,Which operation reads the top of a Java Stack without removal?,pop,push,peek,clear,C
+Q16,Java,What value does a boolean instance field receive by default?,false,true,null,1,A
+Q17,Networks,Which device typically forwards IP packets between networks?,Repeater,Hub,Router,Patch panel,C
+Q18,OS,Which operation saves one task's CPU state and restores another's?,Formatting,Context switch,Linking,Compilation,B
+Q19,DBMS,Which command makes a pending SQL transaction permanent?,ROLLBACK,SELECT,COMMIT,EXPLAIN,C
+Q20,Structures,Which traversal visits an entire level before the next in a tree?,Preorder,Postorder,Inorder,Breadth first,D
+Q21,Java,Which method compares the characters of two non-null String objects?,equals,size,split,trim,A
+Q22,Networks,Which protocol commonly assigns IPv4 settings automatically?,SMTP,DNS,DHCP,FTP,C
+Q23,OS,What does a mutex typically protect?,A screen pixel,A critical section,An executable extension,A disk label,B
+Q24,DBMS,Which join keeps unmatched rows from the left table along with matching rows only from the right?,INNER JOIN,CROSS JOIN,RIGHT JOIN,LEFT JOIN,D
+Q25,Structures,How many edges are in a tree with seven vertices?,6,7,8,14,A
+Q26,Java,Which keyword prevents a local variable from being reassigned?,static,final,public,break,B
+Q27,Networks,Which protocol is commonly used to send email between mail servers?,IMAP,POP3,SMTP,NTP,C
+Q28,OS,Which scheduling policy rotates runnable tasks using a time quantum?,Shortest job first,First come first served,Nonpreemptive priority,Round robin,D
+Q29,DBMS,Which clause orders a query result by a given column?,ORDER BY,GROUP BY,WHERE,LIMIT,A
+Q30,Structures,Which Java collection rejects duplicate elements by definition?,ArrayList,LinkedList,HashSet,ArrayDeque,C
