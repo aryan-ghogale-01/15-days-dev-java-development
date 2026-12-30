@@ -1,0 +1,4 @@
+base=50
+weight=20
+distance=0.50
+expressPercent=30
