@@ -1,0 +1,13 @@
+*.class
+*.log.tmp
+out/
+bin/
+build/
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+output/*
+!output/.gitkeep
