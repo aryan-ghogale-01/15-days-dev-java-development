@@ -1,0 +1,9 @@
+Data Quality | Notes on missing observations
+
+A weather station sometimes loses power during heavy rain. The resulting gaps occur during conditions that the research team wants to study.
+
+The first distinction is between the proportion of missing readings and the average across recorded readings. They answer different questions. Replacing every gap with zero would confuse absent measurements with dry conditions. A separate availability flag keeps those meanings distinct during analysis.
+
+Consider a day with no readings at all. How would that affect the proportion of missing readings? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+In a practical demonstration, vary the length of a recording gap while keeping the other conditions fixed. Write a prediction before the first observation. Compare it with the evidence and explain why a different starting point might reverse the apparent result. Clear notes are particularly useful when two groups disagree about interpretation.

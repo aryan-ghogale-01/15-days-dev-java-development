@@ -1,0 +1,9 @@
+Field Notes | Notes on observation records
+
+A field observer writes notes about bird visits at a pond. Some observation periods last ten minutes while others extend for an hour.
+
+The first distinction is between visits per observation hour and the raw count per visit to the pond. They answer different questions. A consistent definition of a visit prevents double counting. Recording the weather and the observation period gives later readers useful context.
+
+Consider a bird briefly leaving and returning. How would that affect visits per observation hour? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+Compare two runs that differ only in the length of each observation. Give each run a label and note the assumptions beside it. If the results look identical, check whether the measurement hides a difference between individual cases. Report the smallest example that would convince another reader that a difference exists.

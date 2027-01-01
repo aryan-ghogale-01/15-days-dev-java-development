@@ -1,0 +1,9 @@
+Operating Systems | Notes on process scheduling
+
+A short interactive job waits behind a long calculation on a shared computer. The operating system can interrupt running work and let another process use the processor.
+
+The first distinction is between the time between requesting a turn and receiving it and the total number of finished jobs. They answer different questions. Short time slices improve responsiveness until switching overhead starts to dominate. A scheduler must also let long computations make progress.
+
+Consider five short requests arriving during one long calculation. How would that affect the time between requesting a turn and receiving it? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+For a short exercise, draw two columns on paper. In the first, describe what you expect before changing the length of a time slice. In the second, record what actually happens. Repeat the comparison with the starting conditions restored. A disagreement is useful evidence when the observations can be traced back to a particular step.

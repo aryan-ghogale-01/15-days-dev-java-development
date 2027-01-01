@@ -1,0 +1,9 @@
+Study Methods | Notes on retrieval practice
+
+A learner rereads a familiar chapter and recognizes most of the examples. Later the same learner struggles to explain the ideas without seeing the page.
+
+The first distinction is between recognition while reading and recall without the original notes. They answer different questions. Short retrieval attempts reveal which connections are hard to reconstruct. Comparing responses after a delay provides a different measure from an immediate quiz.
+
+Consider an answer remembered only after seeing a hint. How would that affect recognition while reading? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+A useful classroom exercise changes the delay before recall across three trials. Label the initial conditions, then collect a short sequence of observations for every trial. Check the most surprising result by hand. Describe which part of the explanation depends on the chosen example and which part applies more generally.

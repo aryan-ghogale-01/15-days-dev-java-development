@@ -1,0 +1,9 @@
+Cloud Computing | Notes on resource allocation
+
+A cloud computing lab models several services sharing a fixed pool of workers. A burst in one queue can consume the capacity needed by another service.
+
+The first distinction is between the waiting time for the quiet service and average utilization across all workers. They answer different questions. Reserving capacity can make response time predictable, even when some machines remain idle. Sharing every worker instead can improve throughput during uneven demand.
+
+Consider a background backup overlapping a classroom demonstration. How would that affect the waiting time for the quiet service? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+Compare two runs that differ only in the number of dedicated workers. Give each run a label and note the assumptions beside it. If the results look identical, check whether the measurement hides a difference between individual cases. Report the smallest example that would convince another reader that a difference exists.

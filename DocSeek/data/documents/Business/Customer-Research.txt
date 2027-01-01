@@ -1,0 +1,9 @@
+Customer Research | Notes on survey design
+
+A cafe collects responses from visitors who scan a code printed on their bills. Frequent customers have more chances to see the survey.
+
+The first distinction is between the number of returned questionnaires and the number of unique visitors. They answer different questions. Voluntary responses may overrepresent strong opinions. Comparing response rates across time periods helps reveal groups that the survey rarely reaches.
+
+Consider two responses from the same visit. How would that affect the number of returned questionnaires? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+Consider what changes as you vary the distribution of invitations across shifts. Start with a small worked example that can be checked without a computer. Then record a second example at a different scale. Keep the units next to the values so that a reader can reconstruct the reasoning behind the comparison.

@@ -1,0 +1,9 @@
+Project Management | Notes on project scheduling
+
+A project team prepares a public demonstration. Equipment checks and rehearsal can happen together, but final recording depends on both activities finishing.
+
+The first distinction is between the elapsed calendar time and the sum of individual effort hours. They answer different questions. The critical path follows the longest chain of dependencies. A delay to an activity with spare time need not change the final delivery date.
+
+Consider a rehearsal that finishes before the equipment arrives. How would that affect the elapsed calendar time? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+For a short exercise, draw two columns on paper. In the first, describe what you expect before changing the duration of a dependent activity. In the second, record what actually happens. Repeat the comparison with the starting conditions restored. A disagreement is useful evidence when the observations can be traced back to a particular step.

@@ -1,0 +1,9 @@
+Data Structures | Notes on queue design
+
+A print room handles jobs from several classes. A first-in first-out queue gives each job a predictable position, although a large print job can delay many small ones.
+
+The first distinction is between the number of jobs waiting and the total pages still waiting. They answer different questions. An array deque supports efficient operations at both ends. Priority ordering needs a tie rule if jobs submitted at the same priority should preserve arrival order.
+
+Consider a cancelled job at the front of the queue. How would that affect the number of jobs waiting? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+A useful classroom exercise changes the ratio of large jobs to small ones across three trials. Label the initial conditions, then collect a short sequence of observations for every trial. Check the most surprising result by hand. Describe which part of the explanation depends on the chosen example and which part applies more generally.

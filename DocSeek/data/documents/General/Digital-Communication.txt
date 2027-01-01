@@ -1,0 +1,9 @@
+Digital Communication | Notes on message clarity
+
+A student group sends a room change through several digital communication channels. Recipients may read an older copy after the new message arrives.
+
+The first distinction is between the number of successful deliveries and the number of people who understood the change. They answer different questions. A timestamp and a clear replacement notice help readers identify the current message. Explicit acknowledgements can reveal misunderstandings that delivery receipts miss.
+
+Consider two messages arriving in reverse order. How would that affect the number of successful deliveries? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+For a short exercise, draw two columns on paper. In the first, describe what you expect before changing the placement of the updated room number. In the second, record what actually happens. Repeat the comparison with the starting conditions restored. A disagreement is useful evidence when the observations can be traced back to a particular step.

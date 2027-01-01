@@ -1,0 +1,9 @@
+Service Operations | Notes on waiting times
+
+A service centre records both scheduled appointments and walk-in visits. Two counters may complete equal numbers of cases while customers experience very different delays.
+
+The first distinction is between the time spent waiting before service and the time spent at the counter. They answer different questions. Averages can hide the longest delays. Comparing the median with the upper tail gives a better picture of a busy afternoon.
+
+Consider several complex requests arriving together. How would that affect the time spent waiting before service? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+A useful classroom exercise changes the number of counters open across three trials. Label the initial conditions, then collect a short sequence of observations for every trial. Check the most surprising result by hand. Describe which part of the explanation depends on the chosen example and which part applies more generally.

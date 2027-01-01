@@ -1,0 +1,9 @@
+Computer Networks | Notes on packet delivery
+
+A computer sends a large photograph across a network shared by several rooms. Packets wait in queues before each link and can arrive at different times.
+
+The first distinction is between the round trip delay for small probes and the sustained transfer rate for the whole image. They answer different questions. Adding bandwidth can shorten transmission time without eliminating propagation delay. Retransmissions also compete with new packets for space in the network.
+
+Consider a busy access point during a class change. How would that affect the round trip delay for small probes? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+Consider what changes as you vary the size of the transferred file. Start with a small worked example that can be checked without a computer. Then record a second example at a different scale. Keep the units next to the values so that a reader can reconstruct the reasoning behind the comparison.

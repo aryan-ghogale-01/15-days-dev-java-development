@@ -1,0 +1,9 @@
+Community Library | Notes on catalogue search
+
+A community library keeps reading notes in topic folders. Readers often remember a phrase about renewable energy without knowing which document contains it.
+
+The first distinction is between the number of matching documents and the frequency of a term inside a document. They answer different questions. A keyword search can combine matches for several words. A rare phrase may still be more informative than a frequently repeated general term.
+
+Consider a title shared by two authors. How would that affect the number of matching documents? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+Consider what changes as you vary the number of query terms. Start with a small worked example that can be checked without a computer. Then record a second example at a different scale. Keep the units next to the values so that a reader can reconstruct the reasoning behind the comparison.

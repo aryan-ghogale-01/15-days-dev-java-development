@@ -1,0 +1,9 @@
+Sensor Design | Notes on sampling intervals
+
+An engineering team records vibrations from a small motor. A slowly sampled sensor trace can make rapid movement appear to be a slower oscillation.
+
+The first distinction is between the interval between measurements and the period of the physical signal. They answer different questions. Aliasing creates patterns that are absent from the original motion. A suitable filter before sampling reduces high frequency components that would distort interpretation.
+
+Consider a steady reference motor with a known rotation rate. How would that affect the interval between measurements? State the assumption that makes the original comparison meaningful, and describe what happens if that assumption no longer holds.
+
+In a practical demonstration, vary the sampling frequency while keeping the other conditions fixed. Write a prediction before the first observation. Compare it with the evidence and explain why a different starting point might reverse the apparent result. Clear notes are particularly useful when two groups disagree about interpretation.
