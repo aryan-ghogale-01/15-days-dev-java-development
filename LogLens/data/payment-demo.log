@@ -1,0 +1,480 @@
+2026-12-29 10:00:00 [INFO] Application started
+2026-12-29 10:00:10 [DEBUG] Processing batch 1
+2026-12-29 10:00:20 [WARN] High memory usage
+2026-12-29 10:00:30 [INFO] Response sent
+2026-12-29 10:00:40 [INFO] Worker ready
+2026-12-29 10:00:50 [INFO] Request completed
+2026-12-29 10:01:00 [DEBUG] Processing batch 6
+2026-12-29 10:01:10 [WARN] High memory usage
+2026-12-29 10:01:20 [INFO] Response sent
+2026-12-29 10:01:30 [INFO] Worker ready
+2026-12-29 10:01:40 [INFO] Request completed
+2026-12-29 10:01:50 [DEBUG] Processing batch 11
+2026-12-29 10:02:00 [WARN] High memory usage
+2026-12-29 10:02:10 [INFO] Response sent
+2026-12-29 10:02:20 [INFO] Worker ready
+2026-12-29 10:02:30 [INFO] Request completed
+2026-12-29 10:02:40 [DEBUG] Processing batch 16
+2026-12-29 10:02:50 [WARN] High memory usage
+2026-12-29 10:03:00 [INFO] Response sent
+2026-12-29 10:03:10 [INFO] Worker ready
+2026-12-29 10:03:20 [INFO] Request completed
+2026-12-29 10:03:30 [DEBUG] Processing batch 21
+2026-12-29 10:03:40 [WARN] High memory usage
+2026-12-29 10:03:50 [INFO] Response sent
+2026-12-29 10:04:00 [INFO] Worker ready
+2026-12-29 10:04:10 [INFO] Request completed
+2026-12-29 10:04:20 [DEBUG] Processing batch 26
+2026-12-29 10:04:30 [WARN] High memory usage
+2026-12-29 10:04:40 [INFO] Response sent
+2026-12-29 10:04:50 [INFO] Worker ready
+2026-12-29 10:05:00 [INFO] Request completed
+2026-12-29 10:05:10 [DEBUG] Processing batch 31
+2026-12-29 10:05:20 [WARN] High memory usage
+2026-12-29 10:05:30 [INFO] Response sent
+2026-12-29 10:05:40 [INFO] Worker ready
+2026-12-29 10:05:50 [INFO] Request completed
+2026-12-29 10:06:00 [DEBUG] Processing batch 36
+2026-12-29 10:06:10 [WARN] High memory usage
+2026-12-29 10:06:20 [INFO] Response sent
+2026-12-29 10:06:30 [INFO] Worker ready
+2026-12-29 10:06:40 [INFO] Request completed
+2026-12-29 10:06:50 [DEBUG] Processing batch 41
+2026-12-29 10:07:00 [WARN] High memory usage
+2026-12-29 10:07:10 [INFO] Response sent
+2026-12-29 10:07:20 [INFO] Worker ready
+malformed event 45
+2026-12-29 10:07:40 [DEBUG] Processing batch 46
+2026-12-29 10:07:50 [WARN] High memory usage
+2026-12-29 10:08:00 [INFO] Response sent
+2026-12-29 10:08:10 [INFO] Worker ready
+2026-12-29 10:08:20 [INFO] Request completed
+2026-12-29 10:08:30 [DEBUG] Processing batch 51
+2026-12-29 10:08:40 [WARN] High memory usage
+2026-12-29 10:08:50 [INFO] Response sent
+2026-12-29 10:09:00 [INFO] Worker ready
+2026-12-29 10:09:10 [INFO] Request completed
+2026-12-29 10:09:20 [ERROR] Request timeout
+2026-12-29 10:09:30 [WARN] High memory usage
+2026-12-29 10:09:40 [INFO] Response sent
+2026-12-29 10:09:50 [INFO] Worker ready
+2026-12-29 10:10:00 [INFO] Request completed
+2026-12-29 10:10:10 [DEBUG] Processing batch 61
+2026-12-29 10:10:20 [WARN] High memory usage
+2026-12-29 10:10:30 [INFO] Response sent
+2026-12-29 10:10:40 [INFO] Worker ready
+2026-12-29 10:10:50 [INFO] Request completed
+2026-12-29 10:11:00 [DEBUG] Processing batch 66
+2026-12-29 10:11:10 [WARN] High memory usage
+2026-12-29 10:11:20 [INFO] Response sent
+2026-12-29 10:11:30 [INFO] Worker ready
+2026-12-29 10:11:40 [INFO] Request completed
+2026-12-29 10:11:50 [DEBUG] Processing batch 71
+2026-12-29 10:12:00 [WARN] High memory usage
+2026-12-29 10:12:10 [INFO] Response sent
+2026-12-29 10:12:20 [INFO] Worker ready
+2026-12-29 10:12:30 [INFO] Request completed
+2026-12-29 10:12:40 [DEBUG] Processing batch 76
+2026-12-29 10:12:50 [WARN] High memory usage
+2026-12-29 10:13:00 [INFO] Response sent
+2026-12-29 10:13:10 [INFO] Worker ready
+2026-12-29 10:13:20 [ERROR] Request timeout
+2026-12-29 10:13:30 [ERROR] Payment simulator timeout
+2026-12-29 10:13:40 [ERROR] Payment simulator timeout
+2026-12-29 10:13:50 [ERROR] Payment simulator timeout
+2026-12-29 10:14:00 [ERROR] Request timeout
+2026-12-29 10:14:10 [ERROR] Payment simulator timeout
+2026-12-29 10:14:20 [ERROR] Payment simulator timeout
+2026-12-29 10:14:30 [ERROR] Payment simulator timeout
+2026-12-29 10:14:40 [ERROR] Request timeout
+2026-12-29 10:14:50 [ERROR] Payment simulator timeout
+2026-12-29 10:15:00 [ERROR] Payment simulator timeout
+2026-12-29 10:15:10 [ERROR] Payment simulator timeout
+2026-12-29 10:15:20 [ERROR] Request timeout
+2026-12-29 10:15:30 [ERROR] Payment simulator timeout
+2026-12-29 10:15:40 [ERROR] Payment simulator timeout
+2026-12-29 10:15:50 [ERROR] Payment simulator timeout
+2026-12-29 10:16:00 [ERROR] Request timeout
+2026-12-29 10:16:10 [ERROR] Payment simulator timeout
+2026-12-29 10:16:20 [ERROR] Payment simulator timeout
+2026-12-29 10:16:30 [INFO] Worker ready
+2026-12-29 10:16:40 [INFO] Request completed
+2026-12-29 10:16:50 [DEBUG] Processing batch 101
+2026-12-29 10:17:00 [WARN] High memory usage
+2026-12-29 10:17:10 [INFO] Response sent
+2026-12-29 10:17:20 [INFO] Worker ready
+2026-12-29 10:17:30 [INFO] Request completed
+2026-12-29 10:17:40 [DEBUG] Processing batch 106
+2026-12-29 10:17:50 [WARN] High memory usage
+2026-12-29 10:18:00 [INFO] Response sent
+2026-12-29 10:18:10 [INFO] Worker ready
+2026-12-29 10:18:20 [INFO] Request completed
+2026-12-29 10:18:30 [DEBUG] Processing batch 111
+2026-12-29 10:18:40 [WARN] High memory usage
+2026-12-29 10:18:50 [INFO] Response sent
+2026-12-29 10:19:00 [INFO] Worker ready
+2026-12-29 10:19:10 [INFO] Request completed
+2026-12-29 10:19:20 [DEBUG] Processing batch 116
+2026-12-29 10:19:30 [WARN] High memory usage
+2026-12-29 10:19:40 [INFO] Response sent
+2026-12-29 10:19:50 [INFO] Worker ready
+2026-12-29 10:20:00 [INFO] Request completed
+2026-12-29 10:20:10 [DEBUG] Processing batch 121
+2026-12-29 10:20:20 [WARN] High memory usage
+2026-12-29 10:20:30 [ERROR] Payment simulator timeout
+2026-12-29 10:20:40 [INFO] Worker ready
+2026-12-29 10:20:50 [INFO] Request completed
+2026-12-29 10:21:00 [DEBUG] Processing batch 126
+2026-12-29 10:21:10 [WARN] High memory usage
+2026-12-29 10:21:20 [INFO] Response sent
+2026-12-29 10:21:30 [INFO] Worker ready
+2026-12-29 10:21:40 [INFO] Request completed
+2026-12-29 10:21:50 [DEBUG] Processing batch 131
+2026-12-29 10:22:00 [WARN] High memory usage
+2026-12-29 10:22:10 [INFO] Response sent
+2026-12-29 10:22:20 [INFO] Worker ready
+2026-12-29 10:22:30 [INFO] Request completed
+2026-12-29 10:22:40 [DEBUG] Processing batch 136
+2026-12-29 10:22:50 [WARN] High memory usage
+2026-12-29 10:23:00 [INFO] Response sent
+2026-12-29 10:23:10 [INFO] Worker ready
+2026-12-29 10:23:20 [INFO] Request completed
+2026-12-29 10:23:30 [DEBUG] Processing batch 141
+2026-12-29 10:23:40 [WARN] High memory usage
+2026-12-29 10:23:50 [INFO] Response sent
+2026-12-29 10:24:00 [INFO] Worker ready
+2026-12-29 10:24:10 [INFO] Request completed
+2026-12-29 10:24:20 [DEBUG] Processing batch 146
+2026-12-29 10:24:30 [WARN] High memory usage
+2026-12-29 10:24:40 [INFO] Response sent
+2026-12-29 10:24:50 [INFO] Worker ready
+2026-12-29 10:25:00 [INFO] Request completed
+2026-12-29 10:25:10 [DEBUG] Processing batch 151
+2026-12-29 10:25:20 [WARN] High memory usage
+2026-12-29 10:25:30 [INFO] Response sent
+2026-12-29 10:25:40 [INFO] Worker ready
+2026-12-29 10:25:50 [INFO] Request completed
+2026-12-29 10:26:00 [DEBUG] Processing batch 156
+2026-12-29 10:26:10 [WARN] High memory usage
+2026-12-29 10:26:20 [INFO] Response sent
+2026-12-29 10:26:30 [INFO] Worker ready
+2026-12-29 10:26:40 [INFO] Request completed
+2026-12-29 10:26:50 [DEBUG] Processing batch 161
+malformed event 162
+2026-12-29 10:27:10 [INFO] Response sent
+2026-12-29 10:27:20 [INFO] Worker ready
+2026-12-29 10:27:30 [INFO] Request completed
+2026-12-29 10:27:40 [DEBUG] Processing batch 166
+2026-12-29 10:27:50 [WARN] High memory usage
+2026-12-29 10:28:00 [INFO] Response sent
+2026-12-29 10:28:10 [INFO] Worker ready
+2026-12-29 10:28:20 [INFO] Request completed
+2026-12-29 10:28:30 [DEBUG] Processing batch 171
+2026-12-29 10:28:40 [WARN] High memory usage
+2026-12-29 10:28:50 [INFO] Response sent
+2026-12-29 10:29:00 [INFO] Worker ready
+2026-12-29 10:29:10 [INFO] Request completed
+2026-12-29 10:29:20 [DEBUG] Processing batch 176
+2026-12-29 10:29:30 [WARN] High memory usage
+2026-12-29 10:29:40 [INFO] Response sent
+2026-12-29 10:29:50 [INFO] Worker ready
+2026-12-29 10:30:00 [INFO] Request completed
+2026-12-29 10:30:10 [DEBUG] Processing batch 181
+2026-12-29 10:30:20 [WARN] High memory usage
+2026-12-29 10:30:30 [INFO] Response sent
+2026-12-29 10:30:40 [INFO] Worker ready
+2026-12-29 10:30:50 [INFO] Request completed
+2026-12-29 10:31:00 [DEBUG] Processing batch 186
+2026-12-29 10:31:10 [WARN] High memory usage
+2026-12-29 10:31:20 [INFO] Response sent
+2026-12-29 10:31:30 [INFO] Worker ready
+2026-12-29 10:31:40 [ERROR] Payment simulator timeout
+2026-12-29 10:31:50 [DEBUG] Processing batch 191
+2026-12-29 10:32:00 [WARN] High memory usage
+2026-12-29 10:32:10 [INFO] Response sent
+2026-12-29 10:32:20 [INFO] Worker ready
+2026-12-29 10:32:30 [INFO] Request completed
+2026-12-29 10:32:40 [DEBUG] Processing batch 196
+2026-12-29 10:32:50 [WARN] High memory usage
+2026-12-29 10:33:00 [INFO] Response sent
+2026-12-29 10:33:10 [INFO] Worker ready
+2026-12-29 10:33:20 [INFO] Request completed
+2026-12-29 10:33:30 [DEBUG] Processing batch 201
+2026-12-29 10:33:40 [WARN] High memory usage
+2026-12-29 10:33:50 [INFO] Response sent
+2026-12-29 10:34:00 [INFO] Worker ready
+2026-12-29 10:34:10 [INFO] Request completed
+2026-12-29 10:34:20 [DEBUG] Processing batch 206
+2026-12-29 10:34:30 [WARN] High memory usage
+2026-12-29 10:34:40 [INFO] Response sent
+2026-12-29 10:34:50 [INFO] Worker ready
+2026-12-29 10:35:00 [INFO] Request completed
+2026-12-29 10:35:10 [DEBUG] Processing batch 211
+2026-12-29 10:35:20 [WARN] High memory usage
+2026-12-29 10:35:30 [INFO] Response sent
+2026-12-29 10:35:40 [INFO] Worker ready
+2026-12-29 10:35:50 [INFO] Request completed
+2026-12-29 10:36:00 [DEBUG] Processing batch 216
+2026-12-29 10:36:10 [WARN] High memory usage
+2026-12-29 10:36:20 [INFO] Response sent
+2026-12-29 10:36:30 [INFO] Worker ready
+2026-12-29 10:36:40 [INFO] Request completed
+2026-12-29 10:36:50 [DEBUG] Processing batch 221
+2026-12-29 10:37:00 [WARN] High memory usage
+2026-12-29 10:37:10 [INFO] Response sent
+2026-12-29 10:37:20 [INFO] Worker ready
+2026-12-29 10:37:30 [INFO] Request completed
+2026-12-29 10:37:40 [DEBUG] Processing batch 226
+2026-12-29 10:37:50 [WARN] High memory usage
+2026-12-29 10:38:00 [INFO] Response sent
+2026-12-29 10:38:10 [INFO] Worker ready
+2026-12-29 10:38:20 [INFO] Request completed
+2026-12-29 10:38:30 [DEBUG] Processing batch 231
+2026-12-29 10:38:40 [WARN] High memory usage
+2026-12-29 10:38:50 [INFO] Response sent
+2026-12-29 10:39:00 [INFO] Worker ready
+2026-12-29 10:39:10 [INFO] Request completed
+2026-12-29 10:39:20 [DEBUG] Processing batch 236
+2026-12-29 10:39:30 [WARN] High memory usage
+2026-12-29 10:39:40 [INFO] Response sent
+2026-12-29 10:39:50 [INFO] Worker ready
+2026-12-29 10:40:00 [INFO] Request completed
+2026-12-29 10:40:10 [DEBUG] Processing batch 241
+2026-12-29 10:40:20 [WARN] High memory usage
+2026-12-29 10:40:30 [INFO] Response sent
+2026-12-29 10:40:40 [INFO] Worker ready
+2026-12-29 10:40:50 [INFO] Request completed
+2026-12-29 10:41:00 [DEBUG] Processing batch 246
+2026-12-29 10:41:10 [WARN] High memory usage
+2026-12-29 10:41:20 [INFO] Response sent
+2026-12-29 10:41:30 [INFO] Worker ready
+2026-12-29 10:41:40 [INFO] Request completed
+2026-12-29 10:41:50 [DEBUG] Processing batch 251
+2026-12-29 10:42:00 [WARN] High memory usage
+2026-12-29 10:42:10 [INFO] Response sent
+2026-12-29 10:42:20 [INFO] Worker ready
+2026-12-29 10:42:30 [INFO] Request completed
+2026-12-29 10:42:40 [DEBUG] Processing batch 256
+2026-12-29 10:42:50 [ERROR] Payment simulator timeout
+2026-12-29 10:43:00 [INFO] Response sent
+2026-12-29 10:43:10 [INFO] Worker ready
+2026-12-29 10:43:20 [INFO] Request completed
+2026-12-29 10:43:30 [DEBUG] Processing batch 261
+2026-12-29 10:43:40 [WARN] High memory usage
+2026-12-29 10:43:50 [INFO] Response sent
+2026-12-29 10:44:00 [INFO] Worker ready
+2026-12-29 10:44:10 [INFO] Request completed
+2026-12-29 10:44:20 [DEBUG] Processing batch 266
+2026-12-29 10:44:30 [WARN] High memory usage
+2026-12-29 10:44:40 [INFO] Response sent
+2026-12-29 10:44:50 [INFO] Worker ready
+2026-12-29 10:45:00 [INFO] Request completed
+2026-12-29 10:45:10 [DEBUG] Processing batch 271
+2026-12-29 10:45:20 [WARN] High memory usage
+2026-12-29 10:45:30 [INFO] Response sent
+2026-12-29 10:45:40 [INFO] Worker ready
+2026-12-29 10:45:50 [INFO] Request completed
+2026-12-29 10:46:00 [DEBUG] Processing batch 276
+2026-12-29 10:46:10 [WARN] High memory usage
+2026-12-29 10:46:20 [INFO] Response sent
+malformed event 279
+2026-12-29 10:46:40 [INFO] Request completed
+2026-12-29 10:46:50 [DEBUG] Processing batch 281
+2026-12-29 10:47:00 [WARN] High memory usage
+2026-12-29 10:47:10 [INFO] Response sent
+2026-12-29 10:47:20 [INFO] Worker ready
+2026-12-29 10:47:30 [INFO] Request completed
+2026-12-29 10:47:40 [DEBUG] Processing batch 286
+2026-12-29 10:47:50 [WARN] High memory usage
+2026-12-29 10:48:00 [INFO] Response sent
+2026-12-29 10:48:10 [INFO] Worker ready
+2026-12-29 10:48:20 [INFO] Request completed
+2026-12-29 10:48:30 [DEBUG] Processing batch 291
+2026-12-29 10:48:40 [WARN] High memory usage
+2026-12-29 10:48:50 [INFO] Response sent
+2026-12-29 10:49:00 [INFO] Worker ready
+2026-12-29 10:49:10 [INFO] Request completed
+2026-12-29 10:49:20 [DEBUG] Processing batch 296
+2026-12-29 10:49:30 [WARN] High memory usage
+2026-12-29 10:49:40 [INFO] Response sent
+2026-12-29 10:49:50 [INFO] Worker ready
+2026-12-29 10:50:00 [INFO] Request completed
+2026-12-29 10:50:10 [DEBUG] Processing batch 301
+2026-12-29 10:50:20 [WARN] High memory usage
+2026-12-29 10:50:30 [INFO] Response sent
+2026-12-29 10:50:40 [INFO] Worker ready
+2026-12-29 10:50:50 [INFO] Request completed
+2026-12-29 10:51:00 [DEBUG] Processing batch 306
+2026-12-29 10:51:10 [WARN] High memory usage
+2026-12-29 10:51:20 [INFO] Response sent
+2026-12-29 10:51:30 [INFO] Worker ready
+2026-12-29 10:51:40 [INFO] Request completed
+2026-12-29 10:51:50 [DEBUG] Processing batch 311
+2026-12-29 10:52:00 [WARN] High memory usage
+2026-12-29 10:52:10 [INFO] Response sent
+2026-12-29 10:52:20 [INFO] Worker ready
+2026-12-29 10:52:30 [INFO] Request completed
+2026-12-29 10:52:40 [DEBUG] Processing batch 316
+2026-12-29 10:52:50 [WARN] High memory usage
+2026-12-29 10:53:00 [INFO] Response sent
+2026-12-29 10:53:10 [INFO] Worker ready
+2026-12-29 10:53:20 [INFO] Request completed
+2026-12-29 10:53:30 [DEBUG] Processing batch 321
+2026-12-29 10:53:40 [WARN] High memory usage
+2026-12-29 10:53:50 [INFO] Response sent
+2026-12-29 10:54:00 [ERROR] Request timeout
+2026-12-29 10:54:10 [INFO] Request completed
+2026-12-29 10:54:20 [DEBUG] Processing batch 326
+2026-12-29 10:54:30 [WARN] High memory usage
+2026-12-29 10:54:40 [INFO] Response sent
+2026-12-29 10:54:50 [INFO] Worker ready
+2026-12-29 10:55:00 [ERROR] Payment simulator timeout
+2026-12-29 10:55:10 [ERROR] Payment simulator timeout
+2026-12-29 10:55:20 [ERROR] Request timeout
+2026-12-29 10:55:30 [ERROR] Payment simulator timeout
+2026-12-29 10:55:40 [ERROR] Payment simulator timeout
+2026-12-29 10:55:50 [ERROR] Payment simulator timeout
+2026-12-29 10:56:00 [ERROR] Request timeout
+2026-12-29 10:56:10 [ERROR] Payment simulator timeout
+2026-12-29 10:56:20 [ERROR] Payment simulator timeout
+2026-12-29 10:56:30 [ERROR] Payment simulator timeout
+2026-12-29 10:56:40 [ERROR] Request timeout
+2026-12-29 10:56:50 [ERROR] Payment simulator timeout
+2026-12-29 10:57:00 [ERROR] Payment simulator timeout
+2026-12-29 10:57:10 [INFO] Response sent
+2026-12-29 10:57:20 [INFO] Worker ready
+2026-12-29 10:57:30 [INFO] Request completed
+2026-12-29 10:57:40 [DEBUG] Processing batch 346
+2026-12-29 10:57:50 [WARN] High memory usage
+2026-12-29 10:58:00 [INFO] Response sent
+2026-12-29 10:58:10 [INFO] Worker ready
+2026-12-29 10:58:20 [INFO] Request completed
+2026-12-29 10:58:30 [DEBUG] Processing batch 351
+2026-12-29 10:58:40 [WARN] High memory usage
+2026-12-29 10:58:50 [INFO] Response sent
+2026-12-29 10:59:00 [INFO] Worker ready
+2026-12-29 10:59:10 [INFO] Request completed
+2026-12-29 10:59:20 [DEBUG] Processing batch 356
+2026-12-29 10:59:30 [WARN] High memory usage
+2026-12-29 10:59:40 [INFO] Response sent
+2026-12-29 10:59:50 [INFO] Worker ready
+2026-12-29 11:00:00 [INFO] Request completed
+2026-12-29 11:00:10 [DEBUG] Processing batch 361
+2026-12-29 11:00:20 [WARN] High memory usage
+2026-12-29 11:00:30 [INFO] Response sent
+2026-12-29 11:00:40 [INFO] Worker ready
+2026-12-29 11:00:50 [INFO] Request completed
+2026-12-29 11:01:00 [DEBUG] Processing batch 366
+2026-12-29 11:01:10 [WARN] High memory usage
+2026-12-29 11:01:20 [INFO] Response sent
+2026-12-29 11:01:30 [INFO] Worker ready
+2026-12-29 11:01:40 [INFO] Request completed
+2026-12-29 11:01:50 [DEBUG] Processing batch 371
+2026-12-29 11:02:00 [WARN] High memory usage
+2026-12-29 11:02:10 [INFO] Response sent
+2026-12-29 11:02:20 [INFO] Worker ready
+2026-12-29 11:02:30 [INFO] Request completed
+2026-12-29 11:02:40 [DEBUG] Processing batch 376
+2026-12-29 11:02:50 [WARN] High memory usage
+2026-12-29 11:03:00 [INFO] Response sent
+2026-12-29 11:03:10 [INFO] Worker ready
+2026-12-29 11:03:20 [INFO] Request completed
+2026-12-29 11:03:30 [DEBUG] Processing batch 381
+2026-12-29 11:03:40 [WARN] High memory usage
+2026-12-29 11:03:50 [INFO] Response sent
+2026-12-29 11:04:00 [INFO] Worker ready
+2026-12-29 11:04:10 [INFO] Request completed
+2026-12-29 11:04:20 [DEBUG] Processing batch 386
+2026-12-29 11:04:30 [WARN] High memory usage
+2026-12-29 11:04:40 [INFO] Response sent
+2026-12-29 11:04:50 [INFO] Worker ready
+2026-12-29 11:05:00 [INFO] Request completed
+2026-12-29 11:05:10 [ERROR] Payment simulator timeout
+2026-12-29 11:05:20 [WARN] High memory usage
+2026-12-29 11:05:30 [INFO] Response sent
+2026-12-29 11:05:40 [INFO] Worker ready
+2026-12-29 11:05:50 [INFO] Request completed
+malformed event 396
+2026-12-29 11:06:10 [WARN] High memory usage
+2026-12-29 11:06:20 [INFO] Response sent
+2026-12-29 11:06:30 [INFO] Worker ready
+2026-12-29 11:06:40 [INFO] Request completed
+2026-12-29 11:06:50 [DEBUG] Processing batch 401
+2026-12-29 11:07:00 [WARN] High memory usage
+2026-12-29 11:07:10 [INFO] Response sent
+2026-12-29 11:07:20 [INFO] Worker ready
+2026-12-29 11:07:30 [INFO] Request completed
+2026-12-29 11:07:40 [DEBUG] Processing batch 406
+2026-12-29 11:07:50 [WARN] High memory usage
+2026-12-29 11:08:00 [INFO] Response sent
+2026-12-29 11:08:10 [INFO] Worker ready
+2026-12-29 11:08:20 [INFO] Request completed
+2026-12-29 11:08:30 [DEBUG] Processing batch 411
+2026-12-29 11:08:40 [WARN] High memory usage
+2026-12-29 11:08:50 [INFO] Response sent
+2026-12-29 11:09:00 [INFO] Worker ready
+2026-12-29 11:09:10 [INFO] Request completed
+2026-12-29 11:09:20 [DEBUG] Processing batch 416
+2026-12-29 11:09:30 [WARN] High memory usage
+2026-12-29 11:09:40 [INFO] Response sent
+2026-12-29 11:09:50 [INFO] Worker ready
+2026-12-29 11:10:00 [INFO] Request completed
+2026-12-29 11:10:10 [DEBUG] Processing batch 421
+2026-12-29 11:10:20 [WARN] High memory usage
+2026-12-29 11:10:30 [INFO] Response sent
+2026-12-29 11:10:40 [INFO] Worker ready
+2026-12-29 11:10:50 [INFO] Request completed
+2026-12-29 11:11:00 [DEBUG] Processing batch 426
+2026-12-29 11:11:10 [WARN] High memory usage
+2026-12-29 11:11:20 [INFO] Response sent
+2026-12-29 11:11:30 [INFO] Worker ready
+2026-12-29 11:11:40 [INFO] Request completed
+2026-12-29 11:11:50 [DEBUG] Processing batch 431
+2026-12-29 11:12:00 [WARN] High memory usage
+2026-12-29 11:12:10 [INFO] Response sent
+2026-12-29 11:12:20 [INFO] Worker ready
+2026-12-29 11:12:30 [INFO] Request completed
+2026-12-29 11:12:40 [DEBUG] Processing batch 436
+2026-12-29 11:12:50 [WARN] High memory usage
+2026-12-29 11:13:00 [INFO] Response sent
+2026-12-29 11:13:10 [INFO] Worker ready
+2026-12-29 11:13:20 [INFO] Request completed
+2026-12-29 11:13:30 [DEBUG] Processing batch 441
+2026-12-29 11:13:40 [WARN] High memory usage
+2026-12-29 11:13:50 [INFO] Response sent
+2026-12-29 11:14:00 [INFO] Worker ready
+2026-12-29 11:14:10 [INFO] Request completed
+2026-12-29 11:14:20 [DEBUG] Processing batch 446
+2026-12-29 11:14:30 [WARN] High memory usage
+2026-12-29 11:14:40 [INFO] Response sent
+2026-12-29 11:14:50 [INFO] Worker ready
+2026-12-29 11:15:00 [INFO] Request completed
+2026-12-29 11:15:10 [DEBUG] Processing batch 451
+2026-12-29 11:15:20 [WARN] High memory usage
+2026-12-29 11:15:30 [INFO] Response sent
+2026-12-29 11:15:40 [INFO] Worker ready
+2026-12-29 11:15:50 [INFO] Request completed
+2026-12-29 11:16:00 [DEBUG] Processing batch 456
+2026-12-29 11:16:10 [WARN] High memory usage
+2026-12-29 11:16:20 [ERROR] Payment simulator timeout
+2026-12-29 11:16:30 [INFO] Worker ready
+2026-12-29 11:16:40 [INFO] Request completed
+2026-12-29 11:16:50 [DEBUG] Processing batch 461
+2026-12-29 11:17:00 [WARN] High memory usage
+2026-12-29 11:17:10 [INFO] Response sent
+2026-12-29 11:17:20 [INFO] Worker ready
+2026-12-29 11:17:30 [INFO] Request completed
+2026-12-29 11:17:40 [DEBUG] Processing batch 466
+2026-12-29 11:17:50 [WARN] High memory usage
+2026-12-29 11:18:00 [INFO] Response sent
+2026-12-29 11:18:10 [INFO] Worker ready
+2026-12-29 11:18:20 [INFO] Request completed
+2026-12-29 11:18:30 [DEBUG] Processing batch 471
+2026-12-29 11:18:40 [WARN] High memory usage
+2026-12-29 11:18:50 [INFO] Response sent
+2026-12-29 11:19:00 [INFO] Worker ready
+2026-12-29 11:19:10 [INFO] Request completed
+2026-12-29 11:19:20 [DEBUG] Processing batch 476
+2026-12-29 11:19:30 [WARN] High memory usage
+2026-12-29 11:19:40 [INFO] Response sent
+2026-12-29 11:19:50 [INFO] Worker ready
